@@ -15,3 +15,6 @@ This program calculates and analyzes student grades for one course.
 python grade_calculator.py
 ### or
 python3 grade_calculator.py
+
+## Where to watch
+https://youtu.be/l-pB0ZhToe8
